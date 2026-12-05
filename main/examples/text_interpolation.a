@@ -1,0 +1,6 @@
+text("Welcome to [language]!")
+
+In this case, you need a declared variable for it to work. 
+Without the variable "language" or another variable, using 
+only text() with [language] or another variable inside and 
+the normal text inside text() will not work. 
